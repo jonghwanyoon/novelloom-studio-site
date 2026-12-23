@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>개인정보처리방침 · NovelLoom Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f9f7f1;color:#192d36;font:16px/1.85 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}main{margin:auto;padding-bottom:60px;width:min(100% - 44px,720px)}header,footer{font-size:14px;padding:20px 0;border-bottom:1px solid #bdbeb5}header a,footer a{font:20px Georgia,serif;letter-spacing:-.03em}a{color:#8f3f2b;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:#43291e}h1{font-size:clamp(30px,6vw,46px);letter-spacing:-.06em;line-height:1.3;margin:54px 0 8px}time{color:#8f3f2b;font-size:14px}h2{font-size:21px;line-height:1.5;letter-spacing:-.035em;margin:34px 0 10px}p,ul{color:#354950;margin:12px 0}ul{padding-left:22px}li{margin:8px 0}code{font-size:.9em}footer{margin-top:38px;border-bottom:0;border-top:1px solid #bdbeb5}
+</style>
+</head>
+<body>
+<main>
+<header><a href="./">NovelLoom Studio</a></header>
+<h1>개인정보처리방침</h1>
+<time datetime="2026-12-23">시행일 2026년 12월 23일</time>
+<p>NovelLoom Studio는 노벨룸 스튜디오 채널 운영자 전용 데스크톱 앱입니다. 운영자가 Google 계정으로 권한을 허용하면 YouTube API 서비스를 통해 해당 채널에 접근합니다. 이 안내 사이트는 방문자의 Google 계정에 접근하지 않습니다.</p>
+<h2>1. 이용하는 정보와 목적</h2>
+<ul>
+<li>채널 이름, ID, 핸들로 운영 채널이 맞는지 확인합니다. 영상 목록과 제목, 설명, 태그, 썸네일, 공개 상태를 조회해 영상을 관리합니다.</li>
+<li>운영자의 요청에 따라 선택한 영상 파일과 메타데이터를 YouTube에 전송해 비공개로 업로드합니다. 영상 정보 변경, 썸네일 설정, 공개 및 예약은 운영자의 승인 후 진행합니다.</li>
+<li>시청자 반응을 확인하고 답변하기 위해 댓글·답글의 ID, 작성자 표시 이름, 본문, 작성 시각, 좋아요 수 및 검토 상태를 조회합니다. 승인한 답글은 YouTube에 공개됩니다.</li>
+<li>기간별 성과를 비교하기 위해 조회수, 시청 시간, 시청 지속률, 유입 경로, 구독자 증감 등 집계 통계를 조회합니다. 별도 수익 권한을 허용한 경우에만 예상 수익과 광고 통계를 조회합니다.</li>
+</ul>
+<h2>2. 저장과 보호</h2>
+<p>로그인은 Google에서 진행하며 앱은 Google 비밀번호를 받지 않습니다. 데스크톱 인증 파일과 갱신 토큰은 운영자 컴퓨터의 사용자 전용 폴더에 보관합니다. 액세스 토큰은 실행 중에만 메모리에서 사용합니다.</p>
+<p>기간 비교를 위해 일별 채널 통계를 로컬 데이터베이스에 저장합니다. 조회한 지 30일이 지난 기록은 다음 캐시 접근 시 삭제합니다. 댓글, 영상별 분석 결과와 수익 정보는 이 데이터베이스에 저장하지 않습니다.</p>
+<h2>3. 정보 전송 및 외부 서비스</h2>
+<p>앱은 인증과 채널 작업에 필요한 정보를 Google 및 YouTube에 전송합니다. 요청한 작업의 결과는 운영자가 연결한 AI 도구에 전달됩니다. 댓글 본문과 통계 등 결과가 AI 서비스에서 처리되거나 대화 기록에 남을 수 있으며, 보관과 삭제에는 해당 서비스의 설정 및 정책이 적용됩니다. 인증 토큰을 AI 응답에 포함하지 않으며, 정보를 판매하거나 광고 목적으로 제공하지 않습니다.</p>
+<p>이 사이트는 별도 쿠키나 광고·추적 스크립트를 사용하지 않습니다. 호스팅 서비스인 GitHub Pages는 보안 목적으로 방문자의 IP 주소를 기록합니다. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a>과 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>을 참고하세요.</p>
+<h2>4. 접근 철회 및 삭제</h2>
+<p>운영자는 언제든 <a href="https://security.google.com/settings/security/permissions">Google 계정 보안 설정</a>에서 앱 권한을 철회할 수 있습니다. 앱 폴더에서 <code>uv run -m youtube.auth logout</code>을 실행하면 로컬 갱신 토큰과 통계 데이터베이스가 삭제됩니다. 완전히 제거하려면 데스크톱 인증 파일과 사용하는 AI 도구의 관련 대화 기록도 별도로 삭제하세요. 권한 철회나 로그아웃만으로 YouTube에 올린 영상과 댓글이 삭제되지는 않습니다.</p>
+<h2>5. 문의 및 변경 안내</h2>
+<p>개인정보 처리 관련 문의나 삭제 요청은 <a href="https://github.com/jonghwanyoon/novelloom-studio-site/issues/new">운영자 문의 게시판</a>으로 보내 주세요. 게시판은 공개되므로 개인정보, 비밀번호, 인증 코드나 토큰은 올리지 마세요. 방침이 변경되면 이 페이지의 내용과 시행일을 갱신합니다.</p>
+<footer><a href="./">NovelLoom Studio</a></footer>
+</main>
+</body>
+</html>
